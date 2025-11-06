@@ -1,0 +1,2 @@
+# Tugasutss7kecerdasanbuatan
+Tugas
